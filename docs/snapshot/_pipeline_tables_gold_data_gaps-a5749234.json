@@ -1,0 +1,1 @@
+{"layer":"gold","name":"data_gaps","columns":[{"name":"source_id","type":"VARCHAR"},{"name":"gap_start","type":"TIMESTAMP"},{"name":"gap_end","type":"TIMESTAMP"},{"name":"missing_periods","type":"INTEGER"}],"sample":[{"source_id":"flotation_plant","gap_start":"2017-03-16 06:00:00","gap_end":"2017-03-29 12:00:00","missing_periods":"318"}]}
